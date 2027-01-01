@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /
+# BETA PREVIEW ONLY: delete this file before the site goes live on teodorolab.mcgill.ca
