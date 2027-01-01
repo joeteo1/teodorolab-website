@@ -387,6 +387,12 @@ nav a[aria-current="page"] {
     word-break: break-word;
 }
 
+.person .profiles {
+    margin: 8px 0 0;
+    font-size: 13px;
+    color: var(--muted);
+}
+
 .roster {
     list-style: none;
     margin: 20px 0 0;
