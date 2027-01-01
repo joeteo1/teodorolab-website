@@ -411,13 +411,15 @@ nav a[aria-current="page"] {
     display: block;
 }
 
-.roster .li {
+.roster .li,
+.person h3 .li {
     display: inline-flex;
     vertical-align: -2px;
     margin-left: 6px;
 }
 
-.roster .li:hover svg path {
+.roster .li:hover svg path,
+.person h3 .li:hover svg path {
     fill: var(--red);
 }
 
