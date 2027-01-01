@@ -9,6 +9,7 @@
           content="The Teodoro Laboratory at McGill University investigates molecular virology, cancer biology, and cellular metabolism.">
 
     <title>Teodoro Laboratory | McGill University</title>
+    <meta name="claude:search" content="Preview of a university research lab website with a video landing page, research, people, teaching and news pages. Visitors browse the lab's research themes, team, courses and news. Clean white and navy design with red accents. A lab homepage or academic group site.">
 
     <style>
 
@@ -30,8 +31,14 @@
             scroll-behavior: smooth;
         }
 
+        html {
+            color-scheme: light;
+            background: white;
+        }
+
         body {
             margin: 0;
+            background: white;
             color: var(--ink);
             font-family: Arial, Helvetica, sans-serif;
             line-height: 1.65;
@@ -163,9 +170,9 @@
 
             background: linear-gradient(
                 90deg,
-                rgba(10, 23, 35, 0.80),
-                rgba(10, 23, 35, 0.43) 65%,
-                rgba(10, 23, 35, 0.22)
+                rgba(10, 23, 35, 0.90),
+                rgba(10, 23, 35, 0.75) 60%,
+                rgba(10, 23, 35, 0.55)
             );
         }
 
@@ -191,8 +198,7 @@
             width: 100%;
             gap: 50px;
 
-            /* Reduced from 25px */
-            margin-bottom: 12px;
+            margin-bottom: 28px;
         }
 
         .institutional-logos a {
@@ -209,11 +215,11 @@
         }
 
         .mcgill-logo {
-            height: 180px;
+            height: 53px;
         }
 
         .goodman-logo {
-            height: 220px;
+            height: 71px;
         }
 
         /* HERO TEXT */
@@ -225,12 +231,14 @@
             margin: 9px 0 18px;
 
             max-width: 900px;
+            text-shadow: 0 2px 18px rgba(0, 0, 0, 0.45);
         }
 
         .film-content p {
             font-size: clamp(20px, 2.5vw, 30px);
             max-width: 680px;
             line-height: 1.4;
+            text-shadow: 0 1px 12px rgba(0, 0, 0, 0.5);
         }
 
         .btn {
@@ -255,8 +263,9 @@
             right: 28px;
             left: 28px;
             text-align: right;
-            color: #e5e9ed;
-            font-size: 11px;
+            color: #ffffff;
+            font-size: 13px;
+            text-shadow: 0 1px 6px rgba(0, 0, 0, 0.7);
         }
 
         /* RESEARCH SECTIONS */
@@ -319,13 +328,14 @@
         /* CONTACT AND FOOTER */
 
         .cta {
-            background: #1c3040;
+            background: #172633;
             color: white;
             padding: 55px 0;
         }
 
         .cta p {
-            color: #d5e0e8;
+            color: #ffffff;
+            font-size: 18px;
         }
 
         .cta a {
@@ -374,11 +384,11 @@
             }
 
             .mcgill-logo {
-                height: 110px;
+                height: 32px;
             }
 
             .goodman-logo {
-                height: 135px;
+                height: 43px;
             }
 
         }
@@ -409,11 +419,11 @@
             }
 
             .mcgill-logo {
-                height: 90px;
+                height: 26px;
             }
 
             .goodman-logo {
-                height: 110px;
+                height: 35px;
             }
 
             .film-credit {
@@ -460,25 +470,18 @@
 
             <nav aria-label="Main navigation">
 
-                <a href="#research">Research</a>
+                <a href="research.html">Research</a>
 
-                <a href="https://www.teodorolab.mcgill.ca/topics.html">
-                    Research Archive
-                </a>
+                <a href="people.html">People</a>
 
-                <a href="https://www.teodorolab.mcgill.ca/team.html">
-                    People
-                </a>
+                <a href="teaching.html">Teaching</a>
 
-                <a href="https://www.teodorolab.mcgill.ca/teach.html">
-                    Teaching
-                </a>
+                <a href="news.html">News</a>
 
-                <a href="https://www.teodorolab.mcgill.ca/news.html">
-                    News
-                </a>
+                <a href="https://pubmed.ncbi.nlm.nih.gov/?term=Teodoro+JG%5BAuthor%5D" target="_blank" rel="noopener noreferrer">Publications</a>
 
                 <a href="#contact">Contact</a>
+
 
             </nav>
 
@@ -596,16 +599,11 @@
                         </span>
 
                         <h3>
-                            Virus–host protein interactions
+                            How viruses hijack cell division
                         </h3>
 
                         <p>
-                            We investigate how viral proteins recognize
-                            and alter host-cell complexes, including
-                            regulators of the cell cycle. Mapping these
-                            interactions can reveal mechanisms of viral
-                            replication and vulnerabilities in cellular
-                            pathways.
+                            Many unrelated viruses have evolved ways to block the anaphase-promoting complex/cyclosome (APC/C), a master regulator of the cell cycle. Using chicken anemia virus, a tiny DNA virus with only three genes, we showed that its Vp3 protein inhibits the APC/C, arresting infected cells in mitosis and raising nucleotide pools to fuel viral replication.
                         </p>
 
                     </article>
@@ -617,15 +615,11 @@
                         </span>
 
                         <h3>
-                            Cell-cycle control and tumour suppression
+                            Mitosis, the APC/C and cancer risk
                         </h3>
 
                         <p>
-                            We study molecular pathways governing cell
-                            division, survival and tumour growth,
-                            including the anaphase-promoting
-                            complex/cyclosome (APC/C) and mechanisms
-                            by which viral proteins perturb these systems.
+                            We study how errors in mitotic control lead to cancer and shape responses to therapy. We identified inherited CDC20 variants that weaken the spindle checkpoint and predispose families to ovarian germ cell tumours, and showed that the mTORC1/S6K/PDCD4/eIF4A pathway decides whether cancer cells survive drugs such as Taxol that arrest them in mitosis.
                         </p>
 
                     </article>
@@ -633,20 +627,15 @@
                     <article class="card">
 
                         <span class="number">
-                            03 / METABOLISM
+                            03 / TUMOUR SIGNALLING
                         </span>
 
                         <h3>
-                            Metabolism, inflammation and cancer
+                            PTEN loss and the V-ATPase in cancer
                         </h3>
 
                         <p>
-                            Our work examines the roles of G0S2 and
-                            lipid-metabolic regulation in cellular
-                            physiology and disease, with particular
-                            interest in how metabolic pathways may
-                            influence inflammatory states and
-                            cancer-associated environments.
+                            Loss of the PTEN tumour suppressor drives aggressive prostate and breast cancers. We found that PTEN loss increases the prorenin receptor (PRR) and V-ATPase activity, which cancer cells need for oncogenic signalling and growth, and that PRR is cleaved by PACE4 into a soluble form that is a candidate biomarker of aggressive prostate cancer.
                         </p>
 
                     </article>
@@ -681,9 +670,9 @@
                     </p>
 
                     <a class="textlink"
-                       href="https://www.teodorolab.mcgill.ca/topics.html">
+                       href="research.html#archive">
 
-                        Explore the historical research archive →
+                        Our research in detail →
 
                     </a>
 
@@ -698,23 +687,25 @@
                     <ul class="bullets">
 
                         <li>
-                            Viral targeting of cellular protein complexes
+                            Viral inhibition of the APC/C and its role in replication
                         </li>
 
                         <li>
-                            Cell-cycle regulation and cancer-associated
-                            vulnerabilities
+                            Mitotic checkpoint defects in inherited cancer predisposition
                         </li>
 
                         <li>
-                            G0S2-dependent metabolic pathways
-                            and inflammation
+                            Translational control and the response to antimitotic chemotherapy
                         </li>
 
                         <li>
-                            Translational questions emerging from
-                            fundamental virology
+                            PTEN, the prorenin receptor and V-ATPase signalling in cancer
                         </li>
+
+                        <li>
+                            Oncolytic viruses and virus–host immune interactions (with collaborators)
+                        </li>
+
 
                     </ul>
 
@@ -755,7 +746,7 @@
                     </p>
 
                     <a class="textlink"
-                       href="https://www.teodorolab.mcgill.ca/team.html">
+                       href="people.html">
 
                         Meet the lab →
 
@@ -781,7 +772,7 @@
                     </p>
 
                     <a class="textlink"
-                       href="https://www.teodorolab.mcgill.ca/teach.html">
+                       href="teaching.html">
 
                         Teaching and student research →
 
@@ -799,7 +790,7 @@
 
             <div class="wrap">
 
-                <div class="eyebrow" style="color:#ff9caa">
+                <div class="eyebrow" style="color:#ffb3be">
                     Contact
                 </div>
 
